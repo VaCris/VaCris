@@ -110,8 +110,8 @@ Me interesa especialmente crear productos que combinen:
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Studios-TKOH/motordesk-app">
-<img src="https://i.ibb.co/5zMRkLb/Motordesk-Login.webp" width="100%" alt="MotorDesk - aplicación web de gestión" />
+<a href="https://motordesk.studios-tkoh.online/login">
+<img src="./Motordesk_Login.webp" width="100%" alt="MotorDesk - aplicación web de gestión" />
 </a>
 
 ### MotorDesk
@@ -126,7 +126,7 @@ Colaboré sobre un **codebase existente**, participando en mejoras de interfaz, 
 <img src="https://img.shields.io/badge/Redux%20Saga-999999?style=flat-square&logo=redux&logoColor=white" alt="Redux Saga" />
 <img src="https://img.shields.io/badge/Dexie-IndexedDB-8F5BFF?style=flat-square" alt="Dexie IndexedDB" />
 
-[`Repositorio`](https://github.com/Studios-TKOH/motordesk-app)
+[`Sitio web`](https://motordesk.studios-tkoh.online/login)
 
 </td>
 <td width="50%" valign="top">
@@ -154,7 +154,7 @@ Desarrollada con una interfaz responsiva orientada a ofrecer una experiencia flu
 <td width="50%" valign="top">
 
 <a href="https://serviserc.pages.dev/">
-<img src="https://i.ibb.co/N67ZxdXK/serviserc.webp" width="100%" alt="Serviserc - sitio web corporativo" />
+<img src="./serviserc.webp" width="100%" alt="Serviserc - sitio web corporativo" />
 </a>
 
 ### Serviserc
@@ -174,7 +174,7 @@ El proyecto incluyó la reestructuración de la interfaz, navegación y componen
 <td width="50%" valign="top">
 
 <a href="https://studios-tkoh.online/">
-<img src="https://i.ibb.co/39V7B160/proyecto-studios-tkoh.webp" width="100%" alt="Studios TKOH - sitio web institucional" />
+<img src="./proyecto-studios-tkoh.webp" width="100%" alt="Studios TKOH - sitio web institucional" />
 </a>
 
 ### Studios TKOH!
@@ -224,7 +224,7 @@ Proyecto freelance para **gestión de licencias y suscripciones digitales**. Par
 <td width="50%" valign="top">
 
 <a href="https://splay.evaluate.codes">
-<img src="https://i.ibb.co/7t1j23KX/splaygo.webp" width="100%" alt="SPlay GO - plataforma de películas y series" />
+<img src="./splaygo.webp" width="100%" alt="SPlay GO - plataforma de películas y series" />
 </a>
 
 ### SPlay GO
@@ -233,7 +233,7 @@ Plataforma web para explorar películas y series mediante un catálogo dinámico
 
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react" alt="React" />
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite" alt="Vite" />
-<img src="https://img.shields.io/badge/TMDB-01b4e4?style=flat-square" alt="TMDB" />
+<img src="https://img.shields.io/badge/TMDB-01b4e4?style=flat-square&logo=tmdb" alt="TMDB" />
 
 [`Sitio web`](https://splay.evaluate.codes)
 
@@ -259,7 +259,7 @@ Aplicación de productividad desarrollada desde cero para gestionar sesiones de 
 <td width="50%" valign="top">
 
 <a href="https://github.com/VaCris/telegram-web-capture">
-<img src="https://i.ibb.co/qMQTPvy0/TG-Downloader.webp" width="100%" alt="Telegram Media Downloader - extensión de navegador" />
+<img src="./TG-Downloader.webp" width="100%" alt="Telegram Media Downloader - extensión de navegador" />
 </a>
 
 ### Telegram Media Downloader
@@ -269,7 +269,7 @@ Extensión de Chrome con **Manifest V3** que restaura el acceso al botón de des
 Implementa Content Scripts, manipulación del DOM y Service Workers sin almacenar ni interceptar los archivos.
 
 <img src="https://img.shields.io/badge/Chrome-Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extensions" />
-<img src="https://img.shields.io/badge/Manifest-V3-4285F4?style=flat-square" alt="Manifest V3" />
+<img src="https://img.shields.io/badge/Manifest-V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Manifest V3" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
 
 [`Repositorio`](https://github.com/VaCris/telegram-web-capture)
@@ -278,7 +278,7 @@ Implementa Content Scripts, manipulación del DOM y Service Workers sin almacena
 <td width="50%" valign="top">
 
 <a href="https://github.com/VaCris/reservation-api">
-<img src="https://i.ibb.co/7xfy7PPq/reservation-api.webp" width="100%" alt="Reservation API - API REST" />
+<img src="./reservation_api.webp" width="100%" alt="Reservation API - API REST" />
 </a>
 
 ### Reservation API
@@ -319,7 +319,7 @@ Participé en mejoras de UI/UX, seguridad, pruebas, procesos backend y refactori
 <td width="50%" valign="top">
 
 <a href="https://aputrak.onrender.com/">
-<img src="https://i.ibb.co/GyWnnw7/Aputrak.webp" width="100%" alt="Aputrak - rediseño de interfaz" />
+<img src="./Aputrak.webp" width="100%" alt="Aputrak - rediseño de interfaz" />
 </a>
 
 ### Aputrak
